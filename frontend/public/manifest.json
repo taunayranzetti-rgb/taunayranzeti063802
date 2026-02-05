@@ -1,0 +1,30 @@
+{
+  "name": "Taunay - Gerenciamento de Artistas e Álbuns",
+  "short_name": "Taunay",
+  "description": "Sistema fullstack para gerenciamento de catálogo de artistas e álbuns musicais",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3B82F6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["music", "entertainment", "utilities"],
+  "lang": "pt-BR"
+}

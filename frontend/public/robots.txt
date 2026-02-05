@@ -1,0 +1,12 @@
+# Robots.txt for Taunay
+# https://www.robotstxt.org/
+
+User-agent: *
+Allow: /
+
+# Disallow admin/internal routes from indexing
+Disallow: /api/
+Disallow: /ws/
+
+# Sitemap
+Sitemap: https://taunay.app/sitemap.xml
